@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — NexTask</title>
+  <meta name="description" content="Learn about NexTask: a modern, glassmorphic to-do manager." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar glass-card">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">✓</span>
+        <span class="brand-text">Nex<span class="text-gradient">Task</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Dashboard</a>
+        <a href="about.html" class="nav-link active">About</a>
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">About</p>
+      <h1>A focused workspace for <span class="text-gradient">getting things done</span>.</h1>
+      <p>NexTask is a modern to-do manager designed around clarity and speed. It pairs a clean, glassmorphic UI with the essentials of effective task management — priorities, due dates, search, filtering, and progress at a glance.</p>
+    </section>
+
+    <section class="feature-grid">
+      <div class="glass-card feature"><div class="feat-icon">✓</div><h3>Add, edit & delete tasks</h3><p>Full CRUD with inline editing.</p></div>
+      <div class="glass-card feature"><div class="feat-icon">⚑</div><h3>Priorities</h3><p>High, medium, and low — visually distinct.</p></div>
+      <div class="glass-card feature"><div class="feat-icon">▦</div><h3>Due date & time</h3><p>Track deadlines with overdue indicators.</p></div>
+      <div class="glass-card feature"><div class="feat-icon">⌕</div><h3>Search</h3><p>Find any task in milliseconds.</p></div>
+      <div class="glass-card feature"><div class="feat-icon">≡</div><h3>Filters</h3><p>All, pending, or completed views.</p></div>
+      <div class="glass-card feature"><div class="feat-icon">✦</div><h3>Progress overview</h3><p>Live stats and a smooth progress bar.</p></div>
+      <div class="glass-card feature"><div class="feat-icon">☾</div><h3>Dark & light mode</h3><p>A polished theme for any time of day.</p></div>
+      <div class="glass-card feature"><div class="feat-icon">⛁</div><h3>Local storage</h3><p>Your tasks persist between visits.</p></div>
+    </section>
+
+    <section class="glass-card tech-section">
+      <h2>Technologies used</h2>
+      <p>Built with a clean, dependency-free stack.</p>
+      <ul class="tech-list">
+        <li>HTML5</li><li>CSS3</li><li>JavaScript (ES6+)</li>
+        <li>Google Fonts (Inter, Sora)</li><li>LocalStorage API</li>
+      </ul>
+    </section>
+
+    <section class="glass-card cta">
+      <div>
+        <h2>Ready to plan your day?</h2>
+        <p>Jump back to the dashboard and add your next task.</p>
+      </div>
+      <a href="index.html" class="btn-primary">Open dashboard</a>
+    </section>
+  </main>
+
+  <footer class="container site-footer">
+    © <span id="year"></span> NexTask — A modern to-do manager.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
